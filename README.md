@@ -1,11 +1,33 @@
-# Sample Snack app
+# Barter System App
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+> Full-featured React Native & Expo mobile app for peer-to-peer item exchange and community bartering
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo-cli](https://docs.expo.io/get-started/installation).
+## Overview
+A cross-platform mobile application developed with **React Native** and **Expo**, powered by **Google Firebase** for realtime user authentication, item storage, and instant exchange coordination.
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+## Key Features
+- **User Authentication**: Secure email and password registration and login via Firebase Authentication.
+- **Item Exchange Marketplace**: Post items available for barter and browse listings from community members.
+- **Navigation Architecture**: Smooth tab-based and drawer-based navigation using React Navigation.
+- **Realtime Notifications**: Cloud notifications alerting users when their items receive exchange inquiries.
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.io/c/snack).
+## Tech Stack
+- **React Native** & **Expo**
+- **Firebase / Cloud Firestore** (Realtime database and user authentication)
+- **React Navigation** (Switch, Tab, and Drawer navigators)
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## Installation & Setup
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/DhruvSPatel6113/barter_system_app.git
+   cd barter_system_app
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the Expo development server:
+   ```bash
+   npx expo start
+   ```
+4. Scan the QR code using the **Expo Go** app on iOS or Android, or run on a connected simulator.
